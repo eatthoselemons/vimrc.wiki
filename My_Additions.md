@@ -21,10 +21,11 @@ Lines are numbered by default
 
 **Note** If you need to type "jk" for some reason you have 2 options:
  + Wait for the 100 (?) millisecond timeout
- + Press 'j' then <space> then <backspace> then 'k'
+ + Press 'j' then ( space ) then ( backspace ) then 'k'
 # Mapleaders
 
 ` ` (space) is mapleader
+
 `,` is the local leader
 
 
