@@ -8,6 +8,8 @@
 
 `K` goes up 10 lines (default none)
 
+`w` + movement goes a window that way ie `wj` goes down one window
+
 # Looks
 
 Tabs are 2 spaces
@@ -21,7 +23,7 @@ Lines are numbered by default
 
 **Note** If you need to type "jk" for some reason you have 2 options:
  + Wait for the 100 (?) millisecond timeout
- + Press 'j' then ( space ) then ( backspace ) then 'k'
+ + Press 'j' then (space) then (backspace) then 'k'
 # Mapleaders
 
 ` ` (space) is mapleader
