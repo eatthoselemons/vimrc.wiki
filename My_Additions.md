@@ -14,11 +14,14 @@ Tabs are 2 spaces
 
 Lines are numbered by default
 
-#Insert mode
+# Insert mode
 
 `jk` exits insert mode (default `Esc)
  + All combinations of capital and lowercase `jk` are mapped to `Esc` in insert mode
 
+**Note** If you need to type "jk" for some reason you have 2 options:
+ + Wait for the 100 (?) millisecond timeout
+ + Press 'j' then <space> then <backspace> then 'k'
 # Mapleaders
 
 `,` is mapleader
@@ -35,6 +38,8 @@ On opening an HTML file it will be auto indented
 `<localleader>c` (space c) starts a comment
 + lines written for python and js
 
+# Abreviations
+`ccopy` remaps to add my personal copyright if you would like to remove that feel free
 
 # Other Remaps
 
