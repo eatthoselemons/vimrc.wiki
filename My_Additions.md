@@ -24,8 +24,8 @@ Lines are numbered by default
  + Press 'j' then <space> then <backspace> then 'k'
 # Mapleaders
 
-`,` is mapleader
-` ` (space) is the local leader
+` ` (space) is mapleader
+`,` is the local leader
 
 
 # Autocommands
